@@ -1,0 +1,10 @@
+EcoVision AI uses the public TrashNet image dataset.
+
+Original authors: Gary Thung and Mindy Yang.
+Original repository: https://github.com/garythung/trashnet
+Dataset download: https://huggingface.co/datasets/garythung/trashnet
+Original report: Thung, G. and Yang, M. (2016), Classification of Trash for Recyclability Status, Stanford CS229 project.
+
+The original dataset contains 2,527 images in six categories: glass, paper, cardboard, plastic, metal and trash. EcoVision AI combines paper and cardboard into one class, uses plastic, paper-and-cardboard, metal and glass, and excludes trash from the trained four-class model.
+
+Verify the applicable dataset terms before redistributing any images. Keep this attribution with the project.

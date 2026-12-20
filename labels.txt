@@ -1,0 +1,4 @@
+0 Plastic
+1 Paper & Cardboard
+2 Metal
+3 Glass
