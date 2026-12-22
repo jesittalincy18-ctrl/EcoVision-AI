@@ -1,0 +1,363 @@
+﻿filename,actual,predicted,top_model_score,correct,score_Plastic,score_Paper & Cardboard,score_Metal,score_Glass
+dataset\test\Plastic\plastic_0000_3878ffa5.jpg,Plastic,Plastic,0.999968,True,0.999968,0.000003,0.000000,0.000029
+dataset\test\Plastic\plastic_0001_fea4864e.jpg,Plastic,Glass,0.431907,False,0.412958,0.000000,0.155135,0.431907
+dataset\test\Plastic\plastic_0002_f4b7419b.jpg,Plastic,Plastic,0.999943,True,0.999943,0.000000,0.000000,0.000057
+dataset\test\Plastic\plastic_0003_5337497b.jpg,Plastic,Metal,0.925817,False,0.009665,0.000096,0.925817,0.064422
+dataset\test\Plastic\plastic_0004_0be27aff.jpg,Plastic,Plastic,0.999999,True,0.999999,0.000000,0.000000,0.000001
+dataset\test\Plastic\plastic_0005_a149a171.jpg,Plastic,Plastic,0.992465,True,0.992465,0.000000,0.006773,0.000762
+dataset\test\Plastic\plastic_0006_528f6e47.jpg,Plastic,Plastic,0.994386,True,0.994386,0.000000,0.000000,0.005614
+dataset\test\Plastic\plastic_0007_1efae6f4.jpg,Plastic,Plastic,0.999980,True,0.999980,0.000000,0.000000,0.000020
+dataset\test\Plastic\plastic_0008_c31079d9.jpg,Plastic,Plastic,1.000000,True,1.000000,0.000000,0.000000,0.000000
+dataset\test\Plastic\plastic_0009_efb4cce5.jpg,Plastic,Plastic,0.999999,True,0.999999,0.000000,0.000000,0.000001
+dataset\test\Plastic\plastic_0010_59d43050.jpg,Plastic,Plastic,0.986507,True,0.986507,0.011435,0.000000,0.002058
+dataset\test\Plastic\plastic_0011_7ff040be.jpg,Plastic,Plastic,0.999974,True,0.999974,0.000000,0.000000,0.000026
+dataset\test\Plastic\plastic_0012_4fae2932.jpg,Plastic,Plastic,1.000000,True,1.000000,0.000000,0.000000,0.000000
+dataset\test\Plastic\plastic_0013_c7d363ac.jpg,Plastic,Plastic,0.998573,True,0.998573,0.000000,0.000000,0.001427
+dataset\test\Plastic\plastic_0014_dee6ec8f.jpg,Plastic,Plastic,0.999332,True,0.999332,0.000000,0.000000,0.000667
+dataset\test\Plastic\plastic_0015_dfcdb0a3.jpg,Plastic,Plastic,0.990290,True,0.990290,0.000000,0.000000,0.009710
+dataset\test\Plastic\plastic_0016_0453e0cd.jpg,Plastic,Plastic,1.000000,True,1.000000,0.000000,0.000000,0.000000
+dataset\test\Plastic\plastic_0017_25caac46.jpg,Plastic,Plastic,0.999998,True,0.999998,0.000000,0.000000,0.000002
+dataset\test\Plastic\plastic_0018_c421c21a.jpg,Plastic,Plastic,0.997981,True,0.997981,0.000030,0.000051,0.001938
+dataset\test\Plastic\plastic_0019_40adf9a5.jpg,Plastic,Glass,0.993579,False,0.006421,0.000000,0.000000,0.993579
+dataset\test\Plastic\plastic_0020_e740d8c5.jpg,Plastic,Plastic,0.690073,True,0.690073,0.000000,0.000697,0.309230
+dataset\test\Plastic\plastic_0021_88196e41.jpg,Plastic,Plastic,1.000000,True,1.000000,0.000000,0.000000,0.000000
+dataset\test\Plastic\plastic_0022_87814e15.jpg,Plastic,Plastic,0.999397,True,0.999397,0.000000,0.000000,0.000603
+dataset\test\Plastic\plastic_0023_54966fda.jpg,Plastic,Plastic,0.999982,True,0.999982,0.000000,0.000018,0.000000
+dataset\test\Plastic\plastic_0024_129a7495.jpg,Plastic,Plastic,0.999977,True,0.999977,0.000000,0.000000,0.000023
+dataset\test\Plastic\plastic_0025_43872f6f.jpg,Plastic,Glass,0.524362,False,0.465938,0.009447,0.000253,0.524362
+dataset\test\Plastic\plastic_0026_3c3baed5.jpg,Plastic,Metal,0.842525,False,0.000029,0.000000,0.842525,0.157445
+dataset\test\Plastic\plastic_0027_6ec3b8ff.jpg,Plastic,Glass,0.998752,False,0.000586,0.000051,0.000611,0.998752
+dataset\test\Plastic\plastic_0028_60b731fd.jpg,Plastic,Plastic,0.999001,True,0.999001,0.000000,0.000000,0.000999
+dataset\test\Plastic\plastic_0029_b3e0a91c.jpg,Plastic,Plastic,0.999903,True,0.999903,0.000000,0.000000,0.000097
+dataset\test\Plastic\plastic_0030_497de8a7.jpg,Plastic,Paper & Cardboard,0.998379,False,0.001395,0.998379,0.000031,0.000194
+dataset\test\Plastic\plastic_0031_01605f2b.jpg,Plastic,Plastic,0.999978,True,0.999978,0.000000,0.000002,0.000020
+dataset\test\Plastic\plastic_0032_4f95d865.jpg,Plastic,Glass,0.989352,False,0.010639,0.000000,0.000009,0.989352
+dataset\test\Plastic\plastic_0033_c16e38e2.jpg,Plastic,Plastic,0.995560,True,0.995560,0.000000,0.000000,0.004440
+dataset\test\Plastic\plastic_0034_50bd236d.jpg,Plastic,Glass,0.995693,False,0.004298,0.000000,0.000009,0.995693
+dataset\test\Plastic\plastic_0035_dd38d43a.jpg,Plastic,Plastic,0.912391,True,0.912391,0.000035,0.000002,0.087572
+dataset\test\Plastic\plastic_0036_4ee7c231.jpg,Plastic,Plastic,0.999123,True,0.999123,0.000000,0.000000,0.000877
+dataset\test\Plastic\plastic_0037_25f4863f.jpg,Plastic,Plastic,0.997177,True,0.997177,0.000000,0.000000,0.002823
+dataset\test\Plastic\plastic_0038_ce6d0570.jpg,Plastic,Plastic,0.997009,True,0.997009,0.000000,0.000000,0.002991
+dataset\test\Plastic\plastic_0039_babb53b9.jpg,Plastic,Plastic,1.000000,True,1.000000,0.000000,0.000000,0.000000
+dataset\test\Plastic\plastic_0040_ef9ca357.jpg,Plastic,Plastic,0.999987,True,0.999987,0.000000,0.000000,0.000013
+dataset\test\Plastic\plastic_0041_c79a317f.jpg,Plastic,Plastic,0.999998,True,0.999998,0.000000,0.000000,0.000002
+dataset\test\Plastic\plastic_0042_2cf29c3d.jpg,Plastic,Plastic,0.944225,True,0.944225,0.002640,0.000000,0.053135
+dataset\test\Plastic\plastic_0043_0d944b1e.jpg,Plastic,Plastic,0.990587,True,0.990587,0.000020,0.000952,0.008441
+dataset\test\Plastic\plastic_0044_bb313e49.jpg,Plastic,Plastic,0.996068,True,0.996068,0.000001,0.000003,0.003928
+dataset\test\Plastic\plastic_0045_fe132946.jpg,Plastic,Plastic,0.999997,True,0.999997,0.000000,0.000003,0.000000
+dataset\test\Plastic\plastic_0046_10099fbb.jpg,Plastic,Plastic,0.999835,True,0.999835,0.000000,0.000001,0.000164
+dataset\test\Plastic\plastic_0047_0fc5a290.jpg,Plastic,Plastic,0.999530,True,0.999530,0.000000,0.000000,0.000470
+dataset\test\Plastic\plastic_0048_336bdf73.jpg,Plastic,Plastic,0.998412,True,0.998412,0.000022,0.001257,0.000308
+dataset\test\Plastic\plastic_0049_432f391c.jpg,Plastic,Plastic,1.000000,True,1.000000,0.000000,0.000000,0.000000
+dataset\test\Plastic\plastic_0050_17ef3726.jpg,Plastic,Plastic,0.995312,True,0.995312,0.000000,0.000000,0.004687
+dataset\test\Plastic\plastic_0051_bd284808.jpg,Plastic,Plastic,0.658679,True,0.658679,0.000002,0.000000,0.341319
+dataset\test\Plastic\plastic_0052_bdd60ad7.jpg,Plastic,Plastic,0.945814,True,0.945814,0.024262,0.000000,0.029924
+dataset\test\Plastic\plastic_0053_4fb23090.jpg,Plastic,Plastic,0.999999,True,0.999999,0.000000,0.000000,0.000001
+dataset\test\Plastic\plastic_0054_13948a6f.jpg,Plastic,Metal,0.998748,False,0.000334,0.000000,0.998748,0.000917
+dataset\test\Plastic\plastic_0055_a4418b62.jpg,Plastic,Metal,0.930024,False,0.020827,0.024564,0.930024,0.024585
+dataset\test\Plastic\plastic_0056_07c3afe1.jpg,Plastic,Plastic,0.999979,True,0.999979,0.000000,0.000013,0.000009
+dataset\test\Plastic\plastic_0057_aab41ed7.jpg,Plastic,Plastic,0.999491,True,0.999491,0.000000,0.000000,0.000508
+dataset\test\Plastic\plastic_0058_49f9574b.jpg,Plastic,Plastic,1.000000,True,1.000000,0.000000,0.000000,0.000000
+dataset\test\Plastic\plastic_0059_623499b0.jpg,Plastic,Plastic,0.999991,True,0.999991,0.000000,0.000000,0.000009
+dataset\test\Plastic\plastic_0060_ab2d36a2.jpg,Plastic,Plastic,0.999729,True,0.999729,0.000000,0.000035,0.000236
+dataset\test\Plastic\plastic_0061_f77e8941.jpg,Plastic,Plastic,0.999990,True,0.999990,0.000000,0.000000,0.000011
+dataset\test\Plastic\plastic_0062_27537659.jpg,Plastic,Plastic,0.999999,True,0.999999,0.000000,0.000000,0.000001
+dataset\test\Plastic\plastic_0063_3d217ebd.jpg,Plastic,Plastic,0.999648,True,0.999648,0.000015,0.000000,0.000337
+dataset\test\Plastic\plastic_0064_3eeec47a.jpg,Plastic,Plastic,0.999949,True,0.999949,0.000000,0.000000,0.000051
+dataset\test\Plastic\plastic_0065_434103d3.jpg,Plastic,Plastic,0.919489,True,0.919489,0.000000,0.000001,0.080510
+dataset\test\Plastic\plastic_0066_9eb781de.jpg,Plastic,Plastic,0.997777,True,0.997777,0.000000,0.000000,0.002223
+dataset\test\Plastic\plastic_0067_4c4db8c5.jpg,Plastic,Plastic,0.999991,True,0.999991,0.000000,0.000000,0.000009
+dataset\test\Plastic\plastic_0068_9d43e40a.jpg,Plastic,Plastic,0.999977,True,0.999977,0.000000,0.000000,0.000023
+dataset\test\Plastic\plastic_0069_4d81fc3f.jpg,Plastic,Plastic,0.999780,True,0.999780,0.000000,0.000000,0.000220
+dataset\test\Plastic\plastic_0070_607322ab.jpg,Plastic,Plastic,0.999797,True,0.999797,0.000125,0.000000,0.000078
+dataset\test\Plastic\plastic_0071_909b6e61.jpg,Plastic,Paper & Cardboard,0.999981,False,0.000003,0.999981,0.000000,0.000016
+dataset\test\Plastic\plastic_0072_9613676e.jpg,Plastic,Plastic,0.999304,True,0.999304,0.000000,0.000035,0.000661
+dataset\test\Paper & Cardboard\paper_and_cardboard_0000_20e9ed10.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0001_5c3e45a0.jpg,Paper & Cardboard,Paper & Cardboard,0.999972,True,0.000001,0.999972,0.000000,0.000028
+dataset\test\Paper & Cardboard\paper_and_cardboard_0002_8bf21ff8.jpg,Paper & Cardboard,Paper & Cardboard,0.999944,True,0.000026,0.999944,0.000030,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0003_d7b537ab.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0004_d1c1e863.jpg,Paper & Cardboard,Glass,0.999925,False,0.000000,0.000071,0.000003,0.999925
+dataset\test\Paper & Cardboard\paper_and_cardboard_0005_40cc3be0.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0006_b200ac76.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0007_5a5c7d8c.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0008_3208ddbe.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0009_4bf001f5.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0010_18942994.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0011_209f28d6.jpg,Paper & Cardboard,Paper & Cardboard,0.999999,True,0.000000,0.999999,0.000000,0.000001
+dataset\test\Paper & Cardboard\paper_and_cardboard_0012_21157050.jpg,Paper & Cardboard,Paper & Cardboard,0.731354,True,0.000042,0.731354,0.268009,0.000595
+dataset\test\Paper & Cardboard\paper_and_cardboard_0013_49f8c048.jpg,Paper & Cardboard,Metal,0.955999,False,0.040531,0.001165,0.955999,0.002304
+dataset\test\Paper & Cardboard\paper_and_cardboard_0014_da3b93ae.jpg,Paper & Cardboard,Plastic,0.729334,False,0.729334,0.233756,0.036882,0.000028
+dataset\test\Paper & Cardboard\paper_and_cardboard_0015_92b65c77.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0016_d82b00f2.jpg,Paper & Cardboard,Paper & Cardboard,0.999918,True,0.000081,0.999918,0.000001,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0017_55b1eabc.jpg,Paper & Cardboard,Paper & Cardboard,0.999999,True,0.000001,0.999999,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0018_8b89b7ce.jpg,Paper & Cardboard,Plastic,0.993809,False,0.993809,0.006187,0.000004,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0019_cdf00711.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0020_40c15f2c.jpg,Paper & Cardboard,Plastic,0.993284,False,0.993284,0.000000,0.006716,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0021_14f1d371.jpg,Paper & Cardboard,Paper & Cardboard,0.999987,True,0.000000,0.999987,0.000012,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0022_bb129c16.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0023_2aa081b4.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0024_abfe56a4.jpg,Paper & Cardboard,Paper & Cardboard,0.999999,True,0.000000,0.999999,0.000000,0.000001
+dataset\test\Paper & Cardboard\paper_and_cardboard_0025_9567db15.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0026_871e7f73.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0027_4a10f60d.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0028_3f37045d.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0029_0dfeaf66.jpg,Paper & Cardboard,Paper & Cardboard,0.999999,True,0.000000,0.999999,0.000001,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0030_6d376b25.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0031_67f75dca.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0032_8eaabd63.jpg,Paper & Cardboard,Paper & Cardboard,0.999988,True,0.000000,0.999988,0.000000,0.000012
+dataset\test\Paper & Cardboard\paper_and_cardboard_0033_4a2f447a.jpg,Paper & Cardboard,Paper & Cardboard,0.999998,True,0.000002,0.999998,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0034_fb828cbd.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0035_a59b1394.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0036_f1bc7a6e.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0037_7920e178.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0038_b19d9666.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0039_c2017ff9.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0040_5b47f87a.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0041_799555f6.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0042_03aff658.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0043_a5100072.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0044_ed9d3e39.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0045_614445af.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0046_111e6a78.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0047_c8b305c0.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0048_58bd0dee.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0049_ebf798a4.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0050_a4f01ccc.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0051_a6b5913e.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0052_e68a17b5.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0053_7740b2fe.jpg,Paper & Cardboard,Paper & Cardboard,0.999907,True,0.000000,0.999907,0.000093,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0054_addaa98c.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0055_0ba71d19.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0056_23cc1dea.jpg,Paper & Cardboard,Paper & Cardboard,0.999988,True,0.000004,0.999988,0.000000,0.000008
+dataset\test\Paper & Cardboard\paper_and_cardboard_0057_5a2aabeb.jpg,Paper & Cardboard,Paper & Cardboard,0.999979,True,0.000000,0.999979,0.000000,0.000021
+dataset\test\Paper & Cardboard\paper_and_cardboard_0058_8b34b114.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0059_13121315.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0060_b011485b.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0061_d0c0c888.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0062_c8875217.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0063_9c7b86b2.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0064_444b94c7.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0065_5a87cf53.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0066_ff25d47a.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0067_569765b6.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0068_aeeb88e6.jpg,Paper & Cardboard,Paper & Cardboard,0.999970,True,0.000010,0.999970,0.000019,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0069_a0d3b7da.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0070_235675c8.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0071_40b30da3.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0072_5c30941b.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0073_6d0774c6.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0074_bdf4d3df.jpg,Paper & Cardboard,Paper & Cardboard,0.999976,True,0.000011,0.999976,0.000013,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0075_4481909a.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0076_4ce4a10c.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0077_930d0355.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0078_af1ef760.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0079_4192e741.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0080_3ec63017.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0081_9d8bf03d.jpg,Paper & Cardboard,Paper & Cardboard,0.999865,True,0.000135,0.999865,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0082_805e1f52.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0083_f2ff6b40.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0084_0ff1b124.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0085_97bc272a.jpg,Paper & Cardboard,Paper & Cardboard,0.998721,True,0.000012,0.998721,0.001267,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0086_c960c72e.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0087_53445cd6.jpg,Paper & Cardboard,Glass,0.657162,False,0.000004,0.342832,0.000002,0.657162
+dataset\test\Paper & Cardboard\paper_and_cardboard_0088_4ee7b687.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0089_043af034.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0090_efbae087.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0091_bec09379.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0092_1f7963d7.jpg,Paper & Cardboard,Paper & Cardboard,0.966252,True,0.000000,0.966252,0.000001,0.033746
+dataset\test\Paper & Cardboard\paper_and_cardboard_0093_bcbe9a72.jpg,Paper & Cardboard,Paper & Cardboard,0.999999,True,0.000001,0.999999,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0094_a79b9914.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0095_02734664.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0096_2e15f83b.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0097_5b319666.jpg,Paper & Cardboard,Paper & Cardboard,0.999818,True,0.000014,0.999818,0.000168,0.000001
+dataset\test\Paper & Cardboard\paper_and_cardboard_0098_70aabfb5.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0099_fc42868f.jpg,Paper & Cardboard,Paper & Cardboard,0.999998,True,0.000000,0.999998,0.000000,0.000002
+dataset\test\Paper & Cardboard\paper_and_cardboard_0100_546f12d1.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0101_c7bc0a28.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0102_72a77451.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0103_5d5c006d.jpg,Paper & Cardboard,Paper & Cardboard,0.998994,True,0.000000,0.998994,0.001006,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0104_a261336b.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0105_f9a20a29.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0106_5f4dd2a6.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0107_65652e7e.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0108_addebfd3.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0109_af77a317.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0110_95b04564.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0111_f5938dc2.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0112_094c11f0.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0113_37db246e.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0114_a23ef5ca.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0115_3744e2fb.jpg,Paper & Cardboard,Paper & Cardboard,0.997231,True,0.000000,0.997231,0.000037,0.002732
+dataset\test\Paper & Cardboard\paper_and_cardboard_0116_a297fedf.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0117_23659e1b.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0118_a951bb18.jpg,Paper & Cardboard,Paper & Cardboard,0.999843,True,0.000018,0.999843,0.000139,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0119_dd3a34bc.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0120_dcfb9f62.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0121_2f01d8d3.jpg,Paper & Cardboard,Paper & Cardboard,0.999894,True,0.000003,0.999894,0.000103,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0122_d9cba852.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0123_157dfd03.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0124_f86da541.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0125_928c8d62.jpg,Paper & Cardboard,Paper & Cardboard,0.999999,True,0.000000,0.999999,0.000001,0.000001
+dataset\test\Paper & Cardboard\paper_and_cardboard_0126_7bc30960.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0127_0ee381b9.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0128_caa3129f.jpg,Paper & Cardboard,Paper & Cardboard,0.999998,True,0.000002,0.999998,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0129_251745ae.jpg,Paper & Cardboard,Paper & Cardboard,0.999998,True,0.000000,0.999998,0.000002,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0130_3fbc3354.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0131_6c300464.jpg,Paper & Cardboard,Paper & Cardboard,0.999735,True,0.000264,0.999735,0.000001,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0132_931960c5.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0133_7f1abe09.jpg,Paper & Cardboard,Paper & Cardboard,0.999999,True,0.000001,0.999999,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0134_98b1c289.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000001
+dataset\test\Paper & Cardboard\paper_and_cardboard_0135_1874e7d1.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0136_906d92ab.jpg,Paper & Cardboard,Paper & Cardboard,0.999998,True,0.000002,0.999998,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0137_0fc86c04.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0138_457c8ea1.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0139_df859086.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0140_300bd3de.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0141_401f6c0f.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0142_d492f60f.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0143_893bc7f6.jpg,Paper & Cardboard,Paper & Cardboard,0.999992,True,0.000000,0.999992,0.000008,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0144_e4f2fd2b.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0145_07d0db74.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0146_e282d040.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0147_5c289dc1.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0148_57dfb0c2.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0149_1f63640f.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Paper & Cardboard\paper_and_cardboard_0150_13d441dc.jpg,Paper & Cardboard,Paper & Cardboard,1.000000,True,0.000000,1.000000,0.000000,0.000000
+dataset\test\Metal\metal_0000_8cadb57b.jpg,Metal,Metal,0.999999,True,0.000000,0.000001,0.999999,0.000000
+dataset\test\Metal\metal_0001_935f03c9.jpg,Metal,Metal,0.999587,True,0.000382,0.000000,0.999587,0.000032
+dataset\test\Metal\metal_0002_fae828c5.jpg,Metal,Metal,0.999972,True,0.000000,0.000000,0.999972,0.000028
+dataset\test\Metal\metal_0003_f5feec37.jpg,Metal,Glass,0.839379,False,0.000000,0.000000,0.160621,0.839379
+dataset\test\Metal\metal_0004_da06b934.jpg,Metal,Metal,0.996794,True,0.000007,0.001036,0.996794,0.002162
+dataset\test\Metal\metal_0005_1aa847c6.jpg,Metal,Metal,0.999904,True,0.000000,0.000000,0.999904,0.000096
+dataset\test\Metal\metal_0006_0a74a551.jpg,Metal,Metal,0.999966,True,0.000000,0.000000,0.999966,0.000034
+dataset\test\Metal\metal_0007_a66562c7.jpg,Metal,Metal,0.736372,True,0.000001,0.000043,0.736372,0.263585
+dataset\test\Metal\metal_0008_80182bfa.jpg,Metal,Metal,1.000000,True,0.000000,0.000000,1.000000,0.000000
+dataset\test\Metal\metal_0009_32d00645.jpg,Metal,Metal,0.997704,True,0.000054,0.002136,0.997704,0.000107
+dataset\test\Metal\metal_0010_19323104.jpg,Metal,Metal,0.782614,True,0.217213,0.000147,0.782614,0.000026
+dataset\test\Metal\metal_0011_def675cb.jpg,Metal,Metal,0.999840,True,0.000099,0.000013,0.999840,0.000048
+dataset\test\Metal\metal_0012_6fb0e5d0.jpg,Metal,Metal,0.996218,True,0.000489,0.003293,0.996218,0.000000
+dataset\test\Metal\metal_0013_c4540236.jpg,Metal,Plastic,0.755185,False,0.755185,0.000001,0.243144,0.001670
+dataset\test\Metal\metal_0014_97e509e1.jpg,Metal,Metal,0.620604,True,0.036862,0.000000,0.620604,0.342534
+dataset\test\Metal\metal_0015_33c78692.jpg,Metal,Metal,0.985534,True,0.000102,0.014357,0.985534,0.000007
+dataset\test\Metal\metal_0016_a6eb5678.jpg,Metal,Metal,0.996751,True,0.000055,0.000022,0.996751,0.003171
+dataset\test\Metal\metal_0017_350b2a69.jpg,Metal,Metal,0.999981,True,0.000019,0.000000,0.999981,0.000000
+dataset\test\Metal\metal_0018_86a032b2.jpg,Metal,Metal,0.999997,True,0.000000,0.000000,0.999997,0.000003
+dataset\test\Metal\metal_0019_386b29b0.jpg,Metal,Glass,0.901433,False,0.000700,0.000000,0.097867,0.901433
+dataset\test\Metal\metal_0020_e4c766ce.jpg,Metal,Metal,0.999074,True,0.000000,0.000000,0.999074,0.000925
+dataset\test\Metal\metal_0021_f2d3081b.jpg,Metal,Metal,0.885415,True,0.053069,0.058877,0.885415,0.002639
+dataset\test\Metal\metal_0022_98a327ef.jpg,Metal,Metal,0.958855,True,0.000064,0.038600,0.958855,0.002481
+dataset\test\Metal\metal_0023_b7b20b95.jpg,Metal,Metal,0.948744,True,0.000087,0.000000,0.948744,0.051168
+dataset\test\Metal\metal_0024_c998c208.jpg,Metal,Metal,0.777687,True,0.222084,0.000000,0.777687,0.000229
+dataset\test\Metal\metal_0025_a8a8aa29.jpg,Metal,Metal,0.994403,True,0.000821,0.000014,0.994403,0.004762
+dataset\test\Metal\metal_0026_3b6b4639.jpg,Metal,Metal,0.999982,True,0.000000,0.000000,0.999982,0.000018
+dataset\test\Metal\metal_0027_4dc7a009.jpg,Metal,Metal,0.999941,True,0.000000,0.000000,0.999941,0.000059
+dataset\test\Metal\metal_0028_da57f83c.jpg,Metal,Paper & Cardboard,0.998149,False,0.000000,0.998149,0.001851,0.000000
+dataset\test\Metal\metal_0029_a913a471.jpg,Metal,Metal,0.587939,True,0.276027,0.000002,0.587939,0.136033
+dataset\test\Metal\metal_0030_9b4e1708.jpg,Metal,Paper & Cardboard,0.916370,False,0.000000,0.916370,0.000000,0.083630
+dataset\test\Metal\metal_0031_7e0f52bb.jpg,Metal,Metal,1.000000,True,0.000000,0.000000,1.000000,0.000000
+dataset\test\Metal\metal_0032_dbf41ae4.jpg,Metal,Metal,0.999994,True,0.000000,0.000000,0.999994,0.000006
+dataset\test\Metal\metal_0033_f88b6118.jpg,Metal,Metal,0.999986,True,0.000000,0.000000,0.999986,0.000014
+dataset\test\Metal\metal_0034_dc3693e5.jpg,Metal,Metal,0.999982,True,0.000000,0.000017,0.999982,0.000000
+dataset\test\Metal\metal_0035_a6f094fa.jpg,Metal,Metal,0.999999,True,0.000000,0.000000,0.999999,0.000001
+dataset\test\Metal\metal_0036_cff28b5c.jpg,Metal,Metal,0.999651,True,0.000008,0.000341,0.999651,0.000000
+dataset\test\Metal\metal_0037_a16e7050.jpg,Metal,Metal,0.774999,True,0.000593,0.000010,0.774999,0.224399
+dataset\test\Metal\metal_0038_c82dfb79.jpg,Metal,Metal,0.999998,True,0.000001,0.000001,0.999998,0.000000
+dataset\test\Metal\metal_0039_2611240d.jpg,Metal,Metal,0.999661,True,0.000057,0.000005,0.999661,0.000277
+dataset\test\Metal\metal_0040_66482d32.jpg,Metal,Glass,0.931667,False,0.000002,0.000025,0.068306,0.931667
+dataset\test\Metal\metal_0041_7077f556.jpg,Metal,Metal,0.999999,True,0.000000,0.000000,0.999999,0.000001
+dataset\test\Metal\metal_0042_cfdb664a.jpg,Metal,Plastic,0.995319,False,0.995319,0.000000,0.004610,0.000071
+dataset\test\Metal\metal_0043_ca9ab301.jpg,Metal,Glass,0.995069,False,0.003255,0.000000,0.001676,0.995069
+dataset\test\Metal\metal_0044_a7e91870.jpg,Metal,Metal,0.997834,True,0.000000,0.000000,0.997834,0.002166
+dataset\test\Metal\metal_0045_a2e0b262.jpg,Metal,Metal,0.999906,True,0.000000,0.000058,0.999906,0.000036
+dataset\test\Metal\metal_0046_d707e8ca.jpg,Metal,Metal,0.555092,True,0.000001,0.000000,0.555092,0.444907
+dataset\test\Metal\metal_0047_ad33b544.jpg,Metal,Metal,0.999977,True,0.000001,0.000000,0.999977,0.000022
+dataset\test\Metal\metal_0048_3a0c5eaa.jpg,Metal,Metal,0.999662,True,0.000016,0.000000,0.999662,0.000322
+dataset\test\Metal\metal_0049_235f6058.jpg,Metal,Metal,0.998502,True,0.000000,0.000000,0.998502,0.001498
+dataset\test\Metal\metal_0050_9268fca3.jpg,Metal,Plastic,0.935882,False,0.935882,0.020101,0.044013,0.000004
+dataset\test\Metal\metal_0051_c9dee02a.jpg,Metal,Metal,0.449586,True,0.126997,0.011592,0.449586,0.411825
+dataset\test\Metal\metal_0052_9b8dee57.jpg,Metal,Metal,1.000000,True,0.000000,0.000000,1.000000,0.000000
+dataset\test\Metal\metal_0053_1977d1b1.jpg,Metal,Metal,0.999279,True,0.000537,0.000003,0.999279,0.000181
+dataset\test\Metal\metal_0054_84ee8ba8.jpg,Metal,Metal,0.999998,True,0.000001,0.000001,0.999998,0.000000
+dataset\test\Metal\metal_0055_58cbc57e.jpg,Metal,Metal,0.999385,True,0.000139,0.000009,0.999385,0.000467
+dataset\test\Metal\metal_0056_2a385f7c.jpg,Metal,Glass,0.990054,False,0.000351,0.000000,0.009595,0.990054
+dataset\test\Metal\metal_0057_cd662bd1.jpg,Metal,Metal,0.999994,True,0.000000,0.000001,0.999994,0.000005
+dataset\test\Metal\metal_0058_1ebdf25a.jpg,Metal,Metal,0.999999,True,0.000000,0.000001,0.999999,0.000000
+dataset\test\Metal\metal_0059_afa027bb.jpg,Metal,Paper & Cardboard,0.995360,False,0.002113,0.995360,0.002526,0.000001
+dataset\test\Metal\metal_0060_252699be.jpg,Metal,Metal,0.999957,True,0.000000,0.000043,0.999957,0.000000
+dataset\test\Metal\metal_0061_f83bd2e6.jpg,Metal,Metal,1.000000,True,0.000000,0.000000,1.000000,0.000000
+dataset\test\Glass\glass_0000_91bb6d0d.jpg,Glass,Glass,0.999963,True,0.000036,0.000001,0.000000,0.999963
+dataset\test\Glass\glass_0001_bba6fa94.jpg,Glass,Glass,0.999985,True,0.000000,0.000000,0.000015,0.999985
+dataset\test\Glass\glass_0002_40c64adf.jpg,Glass,Glass,1.000000,True,0.000000,0.000000,0.000000,1.000000
+dataset\test\Glass\glass_0003_145eb3f6.jpg,Glass,Glass,0.999772,True,0.000011,0.000000,0.000216,0.999772
+dataset\test\Glass\glass_0004_666df0d6.jpg,Glass,Glass,0.999985,True,0.000000,0.000000,0.000014,0.999985
+dataset\test\Glass\glass_0005_4897c271.jpg,Glass,Glass,0.995835,True,0.004165,0.000000,0.000000,0.995835
+dataset\test\Glass\glass_0006_9b62621b.jpg,Glass,Glass,0.999985,True,0.000002,0.000000,0.000014,0.999985
+dataset\test\Glass\glass_0007_0e82c581.jpg,Glass,Glass,0.999999,True,0.000000,0.000000,0.000001,0.999999
+dataset\test\Glass\glass_0008_4d9c746c.jpg,Glass,Metal,0.980705,False,0.000004,0.000001,0.980705,0.019290
+dataset\test\Glass\glass_0009_1b8bbbc5.jpg,Glass,Glass,0.985248,True,0.000351,0.000001,0.014400,0.985248
+dataset\test\Glass\glass_0010_6af15ee8.jpg,Glass,Glass,0.923544,True,0.000318,0.000426,0.075713,0.923544
+dataset\test\Glass\glass_0011_75fdcc90.jpg,Glass,Glass,0.999999,True,0.000001,0.000000,0.000000,0.999999
+dataset\test\Glass\glass_0012_944e5651.jpg,Glass,Metal,0.990327,False,0.000010,0.000000,0.990327,0.009664
+dataset\test\Glass\glass_0013_d8e500fc.jpg,Glass,Glass,0.999995,True,0.000000,0.000000,0.000005,0.999995
+dataset\test\Glass\glass_0014_fba6814c.jpg,Glass,Plastic,0.998091,False,0.998091,0.000000,0.000000,0.001909
+dataset\test\Glass\glass_0015_8c73781f.jpg,Glass,Glass,0.996914,True,0.000071,0.000000,0.003015,0.996914
+dataset\test\Glass\glass_0016_01869a88.jpg,Glass,Metal,0.500335,False,0.094309,0.001816,0.500335,0.403540
+dataset\test\Glass\glass_0017_f1c672dc.jpg,Glass,Glass,0.964941,True,0.001732,0.000003,0.033324,0.964941
+dataset\test\Glass\glass_0018_1799f9d2.jpg,Glass,Glass,0.997660,True,0.000000,0.000000,0.002340,0.997660
+dataset\test\Glass\glass_0019_e5027909.jpg,Glass,Glass,0.999974,True,0.000024,0.000000,0.000002,0.999974
+dataset\test\Glass\glass_0020_d86b33b1.jpg,Glass,Glass,0.857184,True,0.042609,0.000020,0.100188,0.857184
+dataset\test\Glass\glass_0021_fbec6dc6.jpg,Glass,Metal,0.652016,False,0.000172,0.000003,0.652016,0.347809
+dataset\test\Glass\glass_0022_0551b237.jpg,Glass,Glass,0.994472,True,0.005528,0.000000,0.000000,0.994472
+dataset\test\Glass\glass_0023_b724eaed.jpg,Glass,Glass,0.997421,True,0.002578,0.000000,0.000000,0.997421
+dataset\test\Glass\glass_0024_1062803c.jpg,Glass,Glass,0.774280,True,0.225715,0.000000,0.000005,0.774280
+dataset\test\Glass\glass_0025_e465e8c7.jpg,Glass,Glass,0.999674,True,0.000157,0.000000,0.000169,0.999674
+dataset\test\Glass\glass_0026_32c115d1.jpg,Glass,Glass,0.999516,True,0.000484,0.000000,0.000000,0.999516
+dataset\test\Glass\glass_0027_f2b66c9c.jpg,Glass,Glass,0.935962,True,0.064038,0.000000,0.000000,0.935962
+dataset\test\Glass\glass_0028_7794601f.jpg,Glass,Glass,0.996281,True,0.000001,0.000000,0.003718,0.996281
+dataset\test\Glass\glass_0029_99b95123.jpg,Glass,Glass,0.948219,True,0.051779,0.000000,0.000001,0.948219
+dataset\test\Glass\glass_0030_c0f1ba91.jpg,Glass,Glass,0.999804,True,0.000196,0.000000,0.000000,0.999804
+dataset\test\Glass\glass_0031_594d18b9.jpg,Glass,Glass,0.999983,True,0.000000,0.000017,0.000000,0.999983
+dataset\test\Glass\glass_0032_24e53e41.jpg,Glass,Glass,0.980944,True,0.019055,0.000000,0.000001,0.980944
+dataset\test\Glass\glass_0033_c3733b31.jpg,Glass,Glass,0.999968,True,0.000032,0.000000,0.000000,0.999968
+dataset\test\Glass\glass_0034_638880e7.jpg,Glass,Glass,1.000000,True,0.000000,0.000000,0.000000,1.000000
+dataset\test\Glass\glass_0035_1c91869b.jpg,Glass,Glass,0.999897,True,0.000103,0.000000,0.000000,0.999897
+dataset\test\Glass\glass_0036_b0eff87a.jpg,Glass,Glass,0.999998,True,0.000002,0.000000,0.000000,0.999998
+dataset\test\Glass\glass_0037_6635bfdf.jpg,Glass,Glass,0.999696,True,0.000303,0.000000,0.000001,0.999696
+dataset\test\Glass\glass_0038_da6de2b9.jpg,Glass,Glass,1.000000,True,0.000000,0.000000,0.000000,1.000000
+dataset\test\Glass\glass_0039_e5d5229f.jpg,Glass,Paper & Cardboard,0.510550,False,0.460104,0.510550,0.022377,0.006970
+dataset\test\Glass\glass_0040_c62d4415.jpg,Glass,Metal,0.949921,False,0.000007,0.001674,0.949921,0.048398
+dataset\test\Glass\glass_0041_7ead0d07.jpg,Glass,Glass,0.996784,True,0.000326,0.000001,0.002889,0.996784
+dataset\test\Glass\glass_0042_1d26d253.jpg,Glass,Glass,0.990859,True,0.005839,0.000000,0.003302,0.990859
+dataset\test\Glass\glass_0043_2c0ef72b.jpg,Glass,Glass,0.999992,True,0.000008,0.000000,0.000000,0.999992
+dataset\test\Glass\glass_0044_87460513.jpg,Glass,Glass,1.000000,True,0.000000,0.000000,0.000000,1.000000
+dataset\test\Glass\glass_0045_ee1dfd95.jpg,Glass,Metal,0.842795,False,0.000216,0.000000,0.842795,0.156988
+dataset\test\Glass\glass_0046_3aaf7bd2.jpg,Glass,Glass,0.980751,True,0.004378,0.011712,0.003159,0.980751
+dataset\test\Glass\glass_0047_0f7b53f3.jpg,Glass,Plastic,0.999886,False,0.999886,0.000000,0.000001,0.000112
+dataset\test\Glass\glass_0048_863c79e0.jpg,Glass,Glass,1.000000,True,0.000000,0.000000,0.000000,1.000000
+dataset\test\Glass\glass_0049_ec665121.jpg,Glass,Glass,0.999823,True,0.000176,0.000000,0.000001,0.999823
+dataset\test\Glass\glass_0050_f4a83e12.jpg,Glass,Glass,0.995362,True,0.000010,0.000000,0.004628,0.995362
+dataset\test\Glass\glass_0051_b14a2987.jpg,Glass,Glass,0.996968,True,0.002923,0.000000,0.000109,0.996968
+dataset\test\Glass\glass_0052_f26dcf63.jpg,Glass,Glass,0.973535,True,0.005749,0.002303,0.018413,0.973535
+dataset\test\Glass\glass_0053_558bdf4d.jpg,Glass,Glass,0.999979,True,0.000020,0.000000,0.000001,0.999979
+dataset\test\Glass\glass_0054_fbbf4df1.jpg,Glass,Plastic,0.711245,False,0.711245,0.000000,0.283880,0.004875
+dataset\test\Glass\glass_0055_57047f23.jpg,Glass,Glass,0.999999,True,0.000000,0.000000,0.000001,0.999999
+dataset\test\Glass\glass_0056_060edb3c.jpg,Glass,Metal,0.997086,False,0.000004,0.000000,0.997086,0.002910
+dataset\test\Glass\glass_0057_16df6207.jpg,Glass,Metal,0.995158,False,0.000206,0.000000,0.995158,0.004636
+dataset\test\Glass\glass_0058_eb3fd227.jpg,Glass,Glass,0.999896,True,0.000000,0.000001,0.000103,0.999896
+dataset\test\Glass\glass_0059_7e102e1f.jpg,Glass,Glass,0.999999,True,0.000000,0.000000,0.000000,0.999999
+dataset\test\Glass\glass_0060_fd69a80c.jpg,Glass,Glass,0.998242,True,0.000022,0.000000,0.001736,0.998242
+dataset\test\Glass\glass_0061_fc5e159c.jpg,Glass,Glass,0.999914,True,0.000083,0.000000,0.000003,0.999914
+dataset\test\Glass\glass_0062_b6cf183c.jpg,Glass,Plastic,0.937159,False,0.937159,0.000000,0.000000,0.062841
+dataset\test\Glass\glass_0063_3a21a89b.jpg,Glass,Glass,0.999463,True,0.000523,0.000000,0.000014,0.999463
+dataset\test\Glass\glass_0064_b5e29e48.jpg,Glass,Metal,0.777459,False,0.000000,0.000000,0.777459,0.222541
+dataset\test\Glass\glass_0065_0cbfc85c.jpg,Glass,Glass,0.999965,True,0.000035,0.000000,0.000000,0.999965
+dataset\test\Glass\glass_0066_0a8307b4.jpg,Glass,Glass,0.659087,True,0.340913,0.000000,0.000000,0.659087
+dataset\test\Glass\glass_0067_87e4b04e.jpg,Glass,Glass,0.999978,True,0.000004,0.000000,0.000018,0.999978
+dataset\test\Glass\glass_0068_cdbec43e.jpg,Glass,Glass,0.999784,True,0.000216,0.000000,0.000001,0.999784
+dataset\test\Glass\glass_0069_e86b3c9b.jpg,Glass,Glass,0.999999,True,0.000001,0.000000,0.000000,0.999999
+dataset\test\Glass\glass_0070_a3235843.jpg,Glass,Glass,0.999987,True,0.000000,0.000000,0.000013,0.999987
+dataset\test\Glass\glass_0071_f3d80718.jpg,Glass,Glass,0.928280,True,0.071719,0.000000,0.000001,0.928280
+dataset\test\Glass\glass_0072_3867502d.jpg,Glass,Glass,0.998874,True,0.001126,0.000000,0.000000,0.998874
+dataset\test\Glass\glass_0073_7a07651e.jpg,Glass,Glass,0.974572,True,0.024592,0.000000,0.000835,0.974572
+dataset\test\Glass\glass_0074_1e7af633.jpg,Glass,Glass,0.999688,True,0.000000,0.000000,0.000312,0.999688
+dataset\test\Glass\glass_0075_0244c880.jpg,Glass,Glass,1.000000,True,0.000000,0.000000,0.000000,1.000000

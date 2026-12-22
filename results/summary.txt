@@ -1,0 +1,22 @@
+ECOVISION AI — HELD-OUT TEST EVALUATION
+================================================
+TensorFlow version: 2.15.1
+Total held-out test images: 362
+Correct predictions: 319
+Overall accuracy: 0.8812 (88.12%)
+
+PER-CLASS METRICS
+Plastic: precision=0.8592, recall=0.8356, F1=0.8472, support=73
+Paper & Cardboard: precision=0.9603, recall=0.9603, F1=0.9603, support=151
+Metal: precision=0.7846, recall=0.8226, F1=0.8031, support=62
+Glass: precision=0.8267, recall=0.8158, F1=0.8212, support=76
+
+CONFUSION MATRIX (rows=actual, columns=predicted)
+Labels: Plastic | Paper & Cardboard | Metal | Glass
+[[ 61   2   4   6]
+ [  3 145   1   2]
+ [  3   3  51   5]
+ [  4   1   9  62]]
+
+Evaluation used only dataset/test images, which were withheld from training.
+Model scores are not necessarily calibrated probabilities.

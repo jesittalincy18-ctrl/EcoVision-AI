@@ -1,0 +1,5 @@
+﻿actual \ predicted,Plastic,Paper & Cardboard,Metal,Glass
+Plastic,61,2,4,6
+Paper & Cardboard,3,145,1,2
+Metal,3,3,51,5
+Glass,4,1,9,62
